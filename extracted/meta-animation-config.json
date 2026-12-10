@@ -1,0 +1,9 @@
+{
+  "bootanim": [
+    {
+      "path": "/system_ext/etc/bootanim/meta-horizonos.glb",
+      "minimum-animation-loops": 0,
+      "minimum-animation-time-seconds": 0
+    }
+  ]
+}
